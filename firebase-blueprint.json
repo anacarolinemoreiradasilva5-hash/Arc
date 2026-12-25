@@ -1,0 +1,109 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Studio preferences for an authenticated user.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID matching path userId." },
+        "displayName": { "type": "string", "description": "Display name shown in the studio." },
+        "defaultUnit": { "type": "string", "enum": ["METERS", "CENTIMETERS", "MILLIMETERS", "FEET", "INCHES"] },
+        "defaultTheme": { "type": "string", "enum": ["DARK_STUDIO", "BLUEPRINT_LIGHT"] },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": ["userId", "displayName", "defaultUnit", "defaultTheme", "createdAt", "updatedAt"]
+    },
+    "ArchProject": {
+      "title": "ArchProject",
+      "description": "A complete editable 3D architectural project owned by a user.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "name": { "type": "string", "description": "Project display name." },
+        "description": { "type": "string", "description": "Project description." },
+        "folder": { "type": "string", "description": "Project folder label." },
+        "templateKey": { "type": "string", "description": "Starter template identifier." },
+        "unitSystem": { "type": "string", "enum": ["METRIC", "IMPERIAL"] },
+        "displayUnit": { "type": "string", "enum": ["METERS", "CENTIMETERS", "MILLIMETERS", "FEET", "INCHES"] },
+        "decimalPrecision": { "type": "integer", "description": "Number of decimal places (0..4)." },
+        "sunHour": { "type": "number", "description": "Solar time of day in hours (0..24)." },
+        "sunAzimuth": { "type": "number", "description": "Solar azimuth in degrees (0..360)." },
+        "renderMode": { "type": "string", "enum": ["REALISTIC", "SHADED", "WIREFRAME", "BLUEPRINT"] },
+        "viewportTheme": { "type": "string", "enum": ["DARK_STUDIO", "BLUEPRINT_LIGHT"] },
+        "elementCount": { "type": "integer", "description": "Count of 3D elements." },
+        "totalAreaM2": { "type": "number", "description": "Total floor area in square meters." },
+        "floorsCount": { "type": "integer", "description": "Number of building floors." },
+        "elements": { "type": "array", "description": "List of editable 3D architectural element maps." },
+        "rooms": { "type": "array", "description": "List of room metadata maps." },
+        "layers": { "type": "array", "description": "List of layer definition maps." },
+        "savedCameras": { "type": "array", "description": "List of saved camera preset maps." },
+        "floors": { "type": "array", "description": "List of floor level configuration maps." },
+        "terrainGrid": { "type": "array", "description": "Compact terrain heightfield values." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": [
+        "userId", "name", "description", "folder", "templateKey",
+        "unitSystem", "displayUnit", "decimalPrecision", "sunHour",
+        "sunAzimuth", "renderMode", "viewportTheme", "elementCount",
+        "totalAreaM2", "floorsCount", "elements", "rooms", "layers",
+        "savedCameras", "floors", "terrainGrid", "createdAt", "updatedAt"
+      ]
+    },
+    "ProjectVersion": {
+      "title": "ProjectVersion",
+      "description": "Immutable snapshot of an architectural project for version recovery.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner UID." },
+        "projectId": { "type": "string", "description": "Parent project ID." },
+        "label": { "type": "string", "description": "Version label." },
+        "summary": { "type": "string", "description": "Short summary of changes." },
+        "elementCount": { "type": "integer" },
+        "elements": { "type": "array" },
+        "rooms": { "type": "array" },
+        "floors": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": ["userId", "projectId", "label", "summary", "elementCount", "elements", "rooms", "floors", "createdAt"]
+    },
+    "CustomMaterial": {
+      "title": "CustomMaterial",
+      "description": "User-saved PBR material preset or favorite.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "name": { "type": "string" },
+        "category": { "type": "string" },
+        "colorHex": { "type": "string" },
+        "roughness": { "type": "number" },
+        "metallic": { "type": "number" },
+        "opacity": { "type": "number" },
+        "pattern": { "type": "string" },
+        "favorite": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": ["userId", "name", "category", "colorHex", "roughness", "metallic", "opacity", "pattern", "favorite", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user studio profile and preferences."
+    },
+    "/users/{userId}/projects/{projectId}": {
+      "schema": { "$ref": "#/entities/ArchProject" },
+      "description": "User-owned 3D architectural projects."
+    },
+    "/users/{userId}/projects/{projectId}/versions/{versionId}": {
+      "schema": { "$ref": "#/entities/ProjectVersion" },
+      "description": "Version history snapshots for a user's project."
+    },
+    "/users/{userId}/materials/{materialId}": {
+      "schema": { "$ref": "#/entities/CustomMaterial" },
+      "description": "User-defined custom PBR materials and favorites."
+    }
+  }
+}

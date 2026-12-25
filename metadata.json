@@ -1,0 +1,6 @@
+{
+  "name": "ArqStudio",
+  "description": "Estúdio 3D profissional de arquitetura, construção, design de interiores e reconstrução por IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

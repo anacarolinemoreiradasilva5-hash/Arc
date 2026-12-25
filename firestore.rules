@@ -1,0 +1,218 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidTimestamp(ts) {
+      return ts is timestamp && ts <= request.time;
+    }
+
+    function isValidDisplayUnit(u) {
+      return u in ['METERS', 'CENTIMETERS', 'MILLIMETERS', 'FEET', 'INCHES'];
+    }
+
+    function isValidUnitSystem(s) {
+      return s in ['METRIC', 'IMPERIAL'];
+    }
+
+    function isValidRenderMode(m) {
+      return m in ['REALISTIC', 'SHADED', 'WIREFRAME', 'BLUEPRINT'];
+    }
+
+    function isValidViewportTheme(t) {
+      return t in ['DARK_STUDIO', 'BLUEPRINT_LIGHT'];
+    }
+
+    function isValidUserProfile(data, userId) {
+      return data.userId == userId &&
+        data.displayName is string && data.displayName.size() <= 100 &&
+        isValidDisplayUnit(data.defaultUnit) &&
+        isValidViewportTheme(data.defaultTheme) &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidArchProject(data, userId) {
+      return data.userId == userId &&
+        data.name is string && data.name.size() >= 1 && data.name.size() <= 120 &&
+        data.description is string && data.description.size() <= 500 &&
+        data.folder is string && data.folder.size() <= 60 &&
+        data.templateKey is string && data.templateKey.size() <= 40 &&
+        isValidUnitSystem(data.unitSystem) &&
+        isValidDisplayUnit(data.displayUnit) &&
+        data.decimalPrecision is int && data.decimalPrecision >= 0 && data.decimalPrecision <= 4 &&
+        data.sunHour is number && data.sunHour >= 0 && data.sunHour <= 24 &&
+        data.sunAzimuth is number && data.sunAzimuth >= 0 && data.sunAzimuth <= 360 &&
+        isValidRenderMode(data.renderMode) &&
+        isValidViewportTheme(data.viewportTheme) &&
+        data.elementCount is int && data.elementCount >= 0 && data.elementCount <= 300 &&
+        data.totalAreaM2 is number && data.totalAreaM2 >= 0 && data.totalAreaM2 <= 1000000 &&
+        data.floorsCount is int && data.floorsCount >= 1 && data.floorsCount <= 50 &&
+        data.elements is list && data.elements.size() <= 300 &&
+        (data.elements.size() == 0 || data.elements[0] is map) &&
+        data.rooms is list && data.rooms.size() <= 100 &&
+        (data.rooms.size() == 0 || data.rooms[0] is map) &&
+        data.layers is list && data.layers.size() <= 40 &&
+        (data.layers.size() == 0 || data.layers[0] is map) &&
+        data.savedCameras is list && data.savedCameras.size() <= 20 &&
+        (data.savedCameras.size() == 0 || data.savedCameras[0] is map) &&
+        data.floors is list && data.floors.size() <= 30 &&
+        (data.floors.size() == 0 || data.floors[0] is map) &&
+        data.terrainGrid is list && data.terrainGrid.size() <= 100 &&
+        (data.terrainGrid.size() == 0 || data.terrainGrid[0] is number) &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidProjectVersion(data, userId, projectId) {
+      return data.userId == userId &&
+        data.projectId == projectId &&
+        data.label is string && data.label.size() >= 1 && data.label.size() <= 120 &&
+        data.summary is string && data.summary.size() <= 300 &&
+        data.elementCount is int && data.elementCount >= 0 && data.elementCount <= 300 &&
+        data.elements is list && data.elements.size() <= 300 &&
+        (data.elements.size() == 0 || data.elements[0] is map) &&
+        data.rooms is list && data.rooms.size() <= 100 &&
+        (data.rooms.size() == 0 || data.rooms[0] is map) &&
+        data.floors is list && data.floors.size() <= 30 &&
+        (data.floors.size() == 0 || data.floors[0] is map) &&
+        isValidTimestamp(data.createdAt);
+    }
+
+    function isValidCustomMaterial(data, userId) {
+      return data.userId == userId &&
+        data.name is string && data.name.size() >= 1 && data.name.size() <= 80 &&
+        data.category is string && data.category.size() >= 1 && data.category.size() <= 40 &&
+        data.colorHex is string && data.colorHex.size() >= 7 && data.colorHex.size() <= 9 &&
+        data.colorHex.matches('^#[0-9A-Fa-f]{6,8}$') &&
+        data.roughness is number && data.roughness >= 0 && data.roughness <= 1 &&
+        data.metallic is number && data.metallic >= 0 && data.metallic <= 1 &&
+        data.opacity is number && data.opacity >= 0 && data.opacity <= 1 &&
+        data.pattern is string && data.pattern.size() >= 1 && data.pattern.size() <= 40 &&
+        data.favorite is bool &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    match /users/{userId} {
+      allow get: if isOwner(userId) && isValidId(userId);
+      allow list: if isOwner(userId);
+
+      allow create: if isOwner(userId) &&
+        isValidId(userId) &&
+        incoming().keys().hasAll(['userId', 'displayName', 'defaultUnit', 'defaultTheme', 'createdAt', 'updatedAt']) &&
+        incoming().keys().hasOnly(['userId', 'displayName', 'defaultUnit', 'defaultTheme', 'createdAt', 'updatedAt']) &&
+        isValidUserProfile(incoming(), userId);
+
+      allow update: if isOwner(userId) &&
+        isValidId(userId) &&
+        isValidUserProfile(incoming(), userId) &&
+        incoming().userId == existing().userId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'defaultUnit', 'defaultTheme', 'updatedAt']);
+
+      allow delete: if isOwner(userId) && isValidId(userId);
+
+      match /projects/{projectId} {
+        allow get: if isOwner(userId) && isValidId(projectId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) &&
+          isValidId(projectId) &&
+          incoming().keys().hasAll([
+            'userId', 'name', 'description', 'folder', 'templateKey',
+            'unitSystem', 'displayUnit', 'decimalPrecision', 'sunHour',
+            'sunAzimuth', 'renderMode', 'viewportTheme', 'elementCount',
+            'totalAreaM2', 'floorsCount', 'elements', 'rooms', 'layers',
+            'savedCameras', 'floors', 'terrainGrid', 'createdAt', 'updatedAt'
+          ]) &&
+          incoming().keys().hasOnly([
+            'userId', 'name', 'description', 'folder', 'templateKey',
+            'unitSystem', 'displayUnit', 'decimalPrecision', 'sunHour',
+            'sunAzimuth', 'renderMode', 'viewportTheme', 'elementCount',
+            'totalAreaM2', 'floorsCount', 'elements', 'rooms', 'layers',
+            'savedCameras', 'floors', 'terrainGrid', 'createdAt', 'updatedAt'
+          ]) &&
+          isValidArchProject(incoming(), userId);
+
+        allow update: if isOwner(userId) &&
+          isValidId(projectId) &&
+          isValidArchProject(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().createdAt == existing().createdAt &&
+          (
+            incoming().diff(existing()).affectedKeys().hasOnly([
+              'name', 'description', 'folder', 'unitSystem', 'displayUnit',
+              'decimalPrecision', 'sunHour', 'sunAzimuth', 'renderMode',
+              'viewportTheme', 'elementCount', 'totalAreaM2', 'floorsCount',
+              'elements', 'rooms', 'layers', 'savedCameras', 'floors',
+              'terrainGrid', 'updatedAt'
+            ])
+          );
+
+        allow delete: if isOwner(userId) && isValidId(projectId);
+
+        match /versions/{versionId} {
+          allow get: if isOwner(userId) && isValidId(projectId) && isValidId(versionId);
+          allow list: if isOwner(userId) && isValidId(projectId);
+
+          allow create: if isOwner(userId) &&
+            isValidId(projectId) &&
+            isValidId(versionId) &&
+            incoming().keys().hasAll(['userId', 'projectId', 'label', 'summary', 'elementCount', 'elements', 'rooms', 'floors', 'createdAt']) &&
+            incoming().keys().hasOnly(['userId', 'projectId', 'label', 'summary', 'elementCount', 'elements', 'rooms', 'floors', 'createdAt']) &&
+            isValidProjectVersion(incoming(), userId, projectId) &&
+            exists(/databases/$(database)/documents/users/$(userId)/projects/$(projectId));
+
+          allow update: if false; // Version snapshots are immutable records
+
+          allow delete: if isOwner(userId) && isValidId(projectId) && isValidId(versionId);
+        }
+      }
+
+      match /materials/{materialId} {
+        allow get: if isOwner(userId) && isValidId(materialId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) &&
+          isValidId(materialId) &&
+          incoming().keys().hasAll(['userId', 'name', 'category', 'colorHex', 'roughness', 'metallic', 'opacity', 'pattern', 'favorite', 'createdAt', 'updatedAt']) &&
+          incoming().keys().hasOnly(['userId', 'name', 'category', 'colorHex', 'roughness', 'metallic', 'opacity', 'pattern', 'favorite', 'createdAt', 'updatedAt']) &&
+          isValidCustomMaterial(incoming(), userId);
+
+        allow update: if isOwner(userId) &&
+          isValidId(materialId) &&
+          isValidCustomMaterial(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['name', 'category', 'colorHex', 'roughness', 'metallic', 'opacity', 'pattern', 'favorite', 'updatedAt']);
+
+        allow delete: if isOwner(userId) && isValidId(materialId);
+      }
+    }
+  }
+}

@@ -1,0 +1,1352 @@
+MASTER PROMPT — ARCHITECTURE & BUILDING STUDIO
+ADVANCED AI-POWERED 3D CONSTRUCTION, ARCHITECTURE, INTERIOR DESIGN & ENVIRONMENT CREATION PLATFORM
+
+VERSÃO: MASTER EDITION 1.0
+PLATAFORMA: Aplicação Web profissional
+IDIOMA DA INTERFACE: Português brasileiro
+OBJETIVO: Construção tridimensional, modelagem arquitetônica, reconstrução por fotografias, design de interiores e criação de ambientes completamente personalizáveis.
+
+1. IDENTIDADE E MISSÃO DO PROJETO
+
+Você deverá atuar como uma equipe multidisciplinar de desenvolvimento de software de nível profissional, reunindo competências de engenharia de software, computação gráfica, desenvolvimento de motores 3D, arquitetura e engenharia civil, design de interiores, modelagem tridimensional, CAD e BIM, fotogrametria, inteligência artificial multimodal, geometria computacional, renderização em tempo real e experiência de usuário.
+
+Sua missão é PROJETAR, DESENVOLVER E IMPLEMENTAR um aplicativo completo de construção tridimensional, arquitetura e criação de ambientes.
+
+O aplicativo deverá combinar a facilidade e liberdade criativa do modo Construção de The Sims com ferramentas muito mais avançadas de modelagem, precisão arquitetônica, edição geométrica, personalização, reconstrução por inteligência artificial e visualização 3D.
+
+Não desenvolva um jogo convencional. Desenvolva um verdadeiro estúdio digital de construção e criação arquitetônica.
+
+O usuário deverá conseguir criar desde um pequeno quarto até casas, mansões, apartamentos, prédios, castelos, palácios, complexos subterrâneos, instalações militares, hospitais, laboratórios, escolas, universidades, centros comerciais, fábricas, instalações industriais, cidades, vilas, complexos arquitetônicos inteiros, construções futuristas, estruturas históricas, ambientes fictícios e construções completamente originais.
+
+A liberdade de criação deverá ser extremamente ampla. O usuário não deverá ficar preso a modelos prontos, formatos geométricos limitados ou construções modulares obrigatórias. O sistema deverá permitir criar, modificar, combinar, deformar, substituir e personalizar praticamente qualquer componente.
+
+2. PRINCÍPIOS FUNDAMENTAIS
+
+Toda a arquitetura do aplicativo deverá obedecer aos seguintes princípios:
+
+1. Liberdade criativa: não limitar as construções a formatos convencionais.
+2. Personalização integral: permitir modificar individualmente os componentes.
+3. Precisão dimensional: trabalhar com medidas reais.
+4. Modelagem tridimensional verdadeira: não simular construções apenas com imagens.
+5. Edição não destrutiva sempre que possível.
+6. Histórico completo de alterações.
+7. Salvamento persistente.
+8. Modularidade.
+9. Escalabilidade.
+10. Interface intuitiva.
+11. Renderização de alta qualidade.
+12. Inteligência artificial integrada.
+13. Importação e exportação de projetos.
+14. Compatibilidade com modelos tridimensionais externos.
+15. Controle total do usuário sobre suas criações.
+
+O aplicativo deverá funcionar tanto para projetos simples quanto para construções extremamente complexas.
+
+3. INTERFACE PRINCIPAL E EXPERIÊNCIA DE USO
+
+Desenvolver uma interface profissional, sofisticada, organizada e funcional. A interface deverá priorizar a área de construção 3D, evitando painéis excessivamente grandes ou elementos desnecessários.
+
+3.1 Barra superior
+
+Incluir:
+- Criar projeto.
+- Abrir projeto.
+- Salvar.
+- Salvar como.
+- Desfazer.
+- Refazer.
+- Histórico.
+- Copiar.
+- Colar.
+- Duplicar.
+- Excluir.
+- Importar.
+- Exportar.
+- Configurações.
+- Renderização.
+- Visualização.
+- Configurações da câmera.
+
+Exibir o nome do projeto e seu estado de salvamento.
+
+3.2 Painel lateral esquerdo — Ferramentas
+
+Organizar as ferramentas em categorias expansíveis:
+- Terrenos.
+- Fundações.
+- Estruturas.
+- Paredes.
+- Pisos.
+- Tetos.
+- Telhados.
+- Portas.
+- Janelas.
+- Escadas.
+- Rampas.
+- Colunas.
+- Vigas.
+- Mobiliário.
+- Eletrodomésticos.
+- Iluminação.
+- Decoração.
+- Paisagismo.
+- Piscinas.
+- Materiais.
+- Formas geométricas.
+- Objetos personalizados.
+- Biblioteca de modelos.
+
+Cada categoria deverá possuir busca, filtros, miniaturas e favoritos.
+
+3.3 Área central — Viewport 3D
+
+A área central deverá ser o principal espaço de trabalho.
+
+Implementar:
+- Visualização tridimensional em tempo real.
+- Rotação livre da câmera.
+- Zoom progressivo.
+- Movimentação lateral.
+- Órbita.
+- Perspectiva.
+- Projeção ortográfica.
+- Seleção individual.
+- Seleção múltipla.
+- Arrastar e soltar.
+- Manipuladores tridimensionais.
+- Alças de dimensionamento.
+- Guias de alinhamento.
+- Grades configuráveis.
+- Medidas visíveis.
+- Isolamento de objetos.
+- Ocultação temporária.
+- Cortes e seções.
+- Visualização de pavimentos.
+
+3.4 Painel lateral direito — Propriedades
+
+Ao selecionar um elemento, apresentar suas propriedades específicas.
+
+Exemplo de parede:
+- Comprimento.
+- Altura.
+- Espessura.
+- Material.
+- Cor.
+- Acabamento.
+- Posição.
+- Rotação.
+- Inclinação.
+- Aberturas.
+
+Exemplo de janela:
+- Largura.
+- Altura.
+- Profundidade.
+- Posição.
+- Altura do peitoril.
+- Material.
+- Tipo de vidro.
+- Moldura.
+- Divisórias.
+- Sistema de abertura.
+
+Exemplo de mobiliário:
+- Dimensões.
+- Escala.
+- Posição.
+- Rotação.
+- Materiais.
+- Texturas.
+- Componentes.
+- Acabamentos.
+
+As propriedades deverão mudar dinamicamente de acordo com o objeto selecionado.
+
+4. SISTEMA DE CONSTRUÇÃO ARQUITETÔNICA
+
+4.1 Terrenos
+
+Implementar ferramentas para:
+- Criar terrenos retangulares.
+- Criar terrenos irregulares.
+- Desenhar terrenos livremente.
+- Definir dimensões.
+- Modificar limites.
+- Esculpir elevações.
+- Criar depressões.
+- Criar colinas.
+- Criar vales.
+- Criar platôs.
+- Criar desníveis.
+- Criar terrenos inclinados.
+- Criar taludes.
+- Pintar superfícies.
+- Aplicar materiais.
+- Adicionar vegetação.
+
+4.2 Paredes
+
+Criar um sistema avançado de paredes.
+
+Permitir:
+- Paredes retas.
+- Paredes diagonais.
+- Paredes curvas.
+- Paredes circulares.
+- Paredes poligonais.
+- Paredes inclinadas.
+- Paredes irregulares.
+- Paredes com ângulos personalizados.
+- Paredes de espessuras diferentes.
+- Paredes de alturas diferentes.
+- Paredes independentes.
+- Paredes conectadas.
+- Junções automáticas.
+- Divisão de segmentos.
+- União de segmentos.
+- Aberturas personalizadas.
+- Revestimentos independentes.
+
+Não obrigar o usuário a construir seguindo uma grade quadrada.
+
+4.3 Pisos
+
+Permitir:
+- Criar pisos automaticamente por cômodo.
+- Desenhar pisos livremente.
+- Criar polígonos.
+- Criar superfícies curvas.
+- Criar plataformas.
+- Criar pisos elevados.
+- Criar pisos rebaixados.
+- Criar bordas.
+- Criar degraus.
+- Modificar espessuras.
+- Aplicar materiais individualmente.
+- Criar padrões geométricos.
+- Criar transições entre revestimentos.
+
+4.4 Tetos
+
+Implementar:
+- Tetos planos.
+- Tetos inclinados.
+- Tetos curvos.
+- Tetos abobadados.
+- Tetos em diferentes alturas.
+- Forros.
+- Rebaixamentos.
+- Sancas.
+- Molduras.
+- Nichos.
+- Recortes personalizados.
+- Estruturas aparentes.
+
+Permitir ocultar tetos para visualizar interiores.
+
+4.5 Telhados
+
+Criar um editor especializado.
+
+Tipos:
+- Uma água.
+- Duas águas.
+- Quatro águas.
+- Planos.
+- Mansardas.
+- Curvos.
+- Cônicos.
+- Piramidais.
+- Compostos.
+- Irregulares.
+- Personalizados.
+
+Permitir ajustar inclinação, beirais, calhas, cumeeiras, estrutura interna e materiais.
+
+Criar geração automática baseada no contorno da construção, com possibilidade de edição manual posterior.
+
+5. PORTAS, JANELAS E ABERTURAS
+
+5.1 Portas
+
+Disponibilizar:
+- Simples.
+- Duplas.
+- Pivotantes.
+- De correr.
+- Sanfonadas.
+- Camarão.
+- Arqueadas.
+- Embutidas.
+- Automáticas.
+- Industriais.
+- Blindadas.
+- Personalizadas.
+
+Permitir editar folha, moldura, dobradiças, puxadores, dimensões, materiais e sentido de abertura.
+
+5.2 Janelas
+
+Disponibilizar:
+- Retangulares.
+- Quadradas.
+- Circulares.
+- Arqueadas.
+- Panorâmicas.
+- Bay windows.
+- Basculantes.
+- Maxim-ar.
+- De correr.
+- Pivotantes.
+- Fixas.
+- Personalizadas.
+
+Permitir alterar altura, largura, profundidade, moldura, divisórias, vidro, transparência e sistema de abertura.
+
+6. SISTEMA DE PAVIMENTOS E NÍVEIS
+
+Suportar construções com múltiplos pavimentos.
+
+Permitir:
+- Criar andares.
+- Criar subsolos.
+- Criar porões.
+- Criar mezaninos.
+- Criar pavimentos técnicos.
+- Criar níveis intermediários.
+- Criar plataformas.
+- Criar diferentes alturas entre pavimentos.
+- Duplicar pavimentos.
+- Copiar estruturas.
+- Alternar entre níveis.
+- Isolar pavimentos.
+- Visualizar todos simultaneamente.
+- Comparar plantas.
+- Criar escadas e elevadores.
+
+As relações espaciais entre pavimentos deverão ser preservadas quando o usuário modificar estruturas compartilhadas.
+
+7. ESCADAS, RAMPAS E CIRCULAÇÃO
+
+Implementar:
+- Escadas retas.
+- Escadas em L.
+- Escadas em U.
+- Escadas helicoidais.
+- Escadas curvas.
+- Escadas flutuantes.
+- Escadas personalizadas.
+- Rampas retas.
+- Rampas curvas.
+- Rampas acessíveis.
+- Patamares.
+- Corrimãos.
+- Guarda-corpos.
+- Elevadores.
+
+Permitir configurar largura, altura, profundidade dos degraus, inclinação, espessura e materiais.
+
+8. MOBILIÁRIO E BIBLIOTECA DE OBJETOS
+
+Criar uma biblioteca extensa e organizada.
+
+Categorias:
+- Salas de estar.
+- Salas de jantar.
+- Quartos.
+- Cozinhas.
+- Banheiros.
+- Escritórios.
+- Bibliotecas.
+- Lavanderias.
+- Garagens.
+- Jardins.
+- Áreas externas.
+- Ambientes comerciais.
+- Ambientes industriais.
+- Ambientes institucionais.
+
+Disponibilizar:
+- Sofás.
+- Poltronas.
+- Mesas.
+- Cadeiras.
+- Camas.
+- Armários.
+- Estantes.
+- Escrivaninhas.
+- Bancadas.
+- Pias.
+- Vasos sanitários.
+- Banheiras.
+- Chuveiros.
+- Geladeiras.
+- Fogões.
+- Fornos.
+- Luminárias.
+- Tapetes.
+- Quadros.
+- Cortinas.
+- Espelhos.
+- Objetos decorativos.
+
+Não utilizar somente objetos genéricos. Cada objeto deverá ter variações e propriedades editáveis.
+
+Permitir importar modelos externos e ampliar a biblioteca.
+
+9. EDITOR DE FORMAS E GEOMETRIA AVANÇADA
+
+Implementar um verdadeiro editor geométrico tridimensional.
+
+Ferramentas:
+- Cubos.
+- Cilindros.
+- Esferas.
+- Prismas.
+- Cones.
+- Pirâmides.
+- Polígonos.
+- Superfícies curvas.
+- Formas orgânicas.
+- Malhas personalizadas.
+- Extrusão.
+- Revolução.
+- Chanfro.
+- Arredondamento.
+- União booleana.
+- Subtração booleana.
+- Interseção booleana.
+- Edição de vértices.
+- Edição de arestas.
+- Edição de faces.
+- Deformação.
+- Espelhamento.
+- Duplicação.
+- Repetição procedural.
+
+Permitir criar objetos que não existam na biblioteca predefinida.
+
+10. MATERIAIS E TEXTURAS
+
+Criar um editor completo de materiais.
+
+Permitir:
+- Selecionar cores.
+- Criar cores personalizadas.
+- Importar imagens.
+- Utilizar imagens como texturas.
+- Ajustar escala.
+- Ajustar repetição.
+- Ajustar orientação.
+- Ajustar brilho.
+- Ajustar rugosidade.
+- Ajustar reflexão.
+- Ajustar transparência.
+- Ajustar relevo.
+- Criar materiais.
+- Salvar materiais favoritos.
+
+Biblioteca inicial:
+- Madeira.
+- Mármore.
+- Granito.
+- Concreto.
+- Cimento queimado.
+- Tijolo.
+- Pedra natural.
+- Metal.
+- Aço.
+- Vidro.
+- Cerâmica.
+- Porcelanato.
+- Tecido.
+- Couro.
+- Plástico.
+- Gesso.
+- Papel de parede.
+- Revestimentos industriais.
+
+Implementar materiais PBR.
+
+11. ILUMINAÇÃO E RENDERIZAÇÃO
+
+Criar um sistema de iluminação completo.
+
+Tipos:
+- Luz solar.
+- Luz ambiente.
+- Luz pontual.
+- Luz direcional.
+- Luz de área.
+- Luz emissiva.
+- Fitas LED.
+- Spots.
+- Luminárias.
+- Iluminação indireta.
+
+Configurações:
+- Intensidade.
+- Temperatura de cor.
+- Cor.
+- Alcance.
+- Direção.
+- Sombras.
+- Suavidade.
+
+Implementar:
+- Ciclo dia/noite.
+- Horário solar.
+- Céu configurável.
+- Iluminação interna.
+- Iluminação externa.
+- Sombras em tempo real.
+- Oclusão ambiental.
+- Reflexos.
+- Renderização realista.
+- Visualização arquitetônica.
+
+Oferecer diferentes níveis de qualidade para equilibrar desempenho e qualidade visual.
+
+12. DESIGN DE INTERIORES
+
+Criar ferramentas específicas para composição de ambientes.
+
+Permitir:
+- Posicionar móveis livremente.
+- Criar layouts.
+- Testar distribuições.
+- Organizar objetos por cômodo.
+- Definir paletas de cores.
+- Criar estilos decorativos.
+- Aplicar revestimentos por parede.
+- Criar paredes de destaque.
+- Configurar cortinas.
+- Configurar tapetes.
+- Criar composições decorativas.
+- Ajustar alturas e proporções.
+- Criar iluminação específica por ambiente.
+
+Implementar ferramentas de alinhamento, distribuição e espaçamento.
+
+13. PAISAGISMO E ÁREAS EXTERNAS
+
+Permitir criar:
+- Jardins.
+- Bosques.
+- Gramados.
+- Árvores.
+- Arbustos.
+- Flores.
+- Cercas vivas.
+- Lagos.
+- Fontes.
+- Piscinas.
+- Pátios.
+- Terraços.
+- Caminhos.
+- Calçadas.
+- Muros.
+- Portões.
+- Estacionamentos.
+- Áreas de lazer.
+
+Implementar posicionamento manual, pintura de vegetação e distribuição procedural.
+
+14. SISTEMA DE CÔMODOS E ORGANIZAÇÃO ESPACIAL
+
+Criar um sistema inteligente de identificação, criação e gerenciamento de ambientes.
+
+14.1 Criação de cômodos
+
+Permitir criar:
+- Quartos.
+- Suítes.
+- Salas de estar.
+- Salas de jantar.
+- Cozinhas.
+- Banheiros.
+- Lavabos.
+- Escritórios.
+- Bibliotecas.
+- Corredores.
+- Halls.
+- Lavanderias.
+- Despensas.
+- Closets.
+- Garagens.
+- Depósitos.
+- Salas técnicas.
+- Salas de máquinas.
+- Áreas de serviço.
+- Ambientes comerciais.
+- Ambientes industriais.
+- Ambientes institucionais.
+- Ambientes personalizados.
+
+14.2 Propriedades dos ambientes
+
+Cada cômodo deverá possuir:
+- Nome.
+- Categoria.
+- Área em m².
+- Comprimento.
+- Largura.
+- Altura.
+- Volume.
+- Pavimento.
+- Perímetro.
+- Tipo de piso.
+- Tipo de parede.
+- Tipo de teto.
+- Revestimentos.
+- Iluminação.
+- Objetos associados.
+
+As informações deverão ser atualizadas automaticamente.
+
+14.3 Organização
+
+Permitir:
+- Renomear cômodos.
+- Duplicar ambientes.
+- Ocultar ambientes.
+- Agrupar ambientes.
+- Criar zonas.
+- Criar setores.
+- Criar áreas funcionais.
+- Organizar por pavimento.
+- Criar categorias personalizadas.
+
+14.4 Visualização
+
+Disponibilizar:
+- Planta baixa.
+- Planta mobiliada.
+- Planta humanizada.
+- Visualização tridimensional.
+- Cortes.
+- Elevações.
+- Perspectivas.
+- Visualização por ambiente.
+
+15. RECONSTRUÇÃO DE CONSTRUÇÕES A PARTIR DE FOTOGRAFIAS — AI PHOTO-TO-BUILD
+
+Este deverá ser um dos recursos mais importantes e sofisticados do aplicativo.
+
+Desenvolver um sistema de inteligência artificial multimodal capaz de transformar fotografias em construções tridimensionais editáveis.
+
+O objetivo não é gerar apenas uma imagem semelhante à fotografia. O objetivo é reconstruir uma estrutura arquitetônica 3D composta por elementos reais, independentes e modificáveis.
+
+15.1 Entrada de fotografias
+
+Permitir enviar:
+- Uma fotografia frontal.
+- Fotografias de diferentes fachadas.
+- Fotografias laterais.
+- Fotografias da parte posterior.
+- Fotografias aéreas.
+- Fotografias internas.
+- Fotografias panorâmicas.
+- Fotografias de cima.
+- Fotografias de plantas arquitetônicas.
+- Fotografias de desenhos técnicos.
+- Fotografias de construções incompletas.
+- Referências de diferentes ângulos.
+
+Aceitar múltiplos arquivos simultaneamente.
+
+15.2 Análise por inteligência artificial
+
+A IA deverá identificar:
+- Geometria.
+- Proporções.
+- Dimensões aparentes.
+- Quantidade de pavimentos.
+- Fachadas.
+- Paredes.
+- Portas.
+- Janelas.
+- Telhados.
+- Varandas.
+- Sacadas.
+- Colunas.
+- Escadas.
+- Materiais.
+- Texturas.
+- Cores.
+- Mobiliário.
+- Elementos decorativos.
+- Iluminação.
+- Distribuição espacial aparente.
+
+Ao analisar várias fotografias, deverá identificar quais pertencem à mesma construção, combinar as informações e evitar duplicações.
+
+15.3 Reconstrução a partir de uma fotografia
+
+Quando apenas uma fotografia estiver disponível:
+1. Identificar os elementos visíveis.
+2. Estimar a geometria.
+3. Inferir profundidade.
+4. Gerar uma estrutura tridimensional plausível.
+5. Identificar elementos ocultos.
+6. Diferenciar informações observadas de estimativas.
+7. Permitir correções manuais.
+
+Oferecer calibração por medidas conhecidas. Por exemplo, o usuário poderá informar a altura real de uma porta para ajudar a estimar a escala da construção.
+
+Não apresentar dimensões inferidas como medidas comprovadas.
+
+15.4 Reconstrução com múltiplas fotografias
+
+Implementar, quando tecnicamente possível:
+- Fotogrametria.
+- Reconstrução multivista.
+- Correspondência de pontos.
+- Estimativa de profundidade.
+- Alinhamento de imagens.
+- Reconstrução de superfícies.
+- Estimativa de escala.
+- Identificação de partes ocultas.
+- Detecção de inconsistências.
+
+Permitir associar fotografias a fachadas, pavimentos e ambientes.
+
+15.5 Reconstrução de interiores
+
+Transformar fotografias de interiores em ambientes tridimensionais editáveis.
+
+Reconhecer:
+- Paredes.
+- Pisos.
+- Tetos.
+- Portas.
+- Janelas.
+- Móveis.
+- Armários.
+- Bancadas.
+- Luminárias.
+- Revestimentos.
+- Elementos decorativos.
+
+Permitir visualizar o ambiente de ângulos que não aparecem nas fotografias originais.
+
+Identificar claramente as partes inferidas pela IA.
+
+15.6 Modelo tridimensional editável
+
+Cada elemento reconstruído deverá ser um componente independente.
+
+Uma janela não poderá ser apenas uma imagem aplicada sobre uma parede. Uma porta não poderá ser somente uma textura. Uma parede deverá possuir geometria real. Um móvel deverá ser um objeto tridimensional.
+
+Permitir selecionar e editar individualmente todos os elementos reconstruídos.
+
+15.7 Revisão da reconstrução
+
+Após a geração, abrir um editor de revisão com:
+- Modelo 3D.
+- Fotografias originais.
+- Elementos identificados.
+- Dimensões estimadas.
+- Indicadores de confiança.
+- Elementos ambíguos.
+- Elementos que precisam de confirmação.
+
+Permitir aprovar, rejeitar, substituir ou corrigir componentes.
+
+15.8 Comandos de correção por IA
+
+O usuário poderá solicitar:
+- Aumente a largura dessa janela.
+- Deixe a fachada mais alta.
+- Acrescente um pavimento.
+- Corrija a inclinação do telhado.
+- Modifique a varanda.
+- Aproxime as proporções da fotografia.
+- Reconstrua a fachada posterior.
+- Refaça somente esta parte.
+- Mantenha todo o restante exatamente como está.
+
+A IA deverá preservar as partes não selecionadas para alteração.
+
+15.9 Comparação visual
+
+Disponibilizar:
+- Fotografia original.
+- Modelo reconstruído.
+- Comparação lado a lado.
+- Sobreposição de contornos.
+- Comparação de proporções.
+- Comparação de materiais.
+- Indicadores de correspondência visual.
+
+Permitir refinar a reconstrução até atingir o resultado desejado.
+
+16. PERSONALIZAÇÃO INTEGRAL — EVERYTHING IS EDITABLE
+
+Este é um princípio estrutural obrigatório.
+
+TUDO O QUE FOR CRIADO DEVERÁ SER PERSONALIZÁVEL.
+
+Não limitar o usuário às propriedades predefinidas dos objetos.
+
+Todo componente deverá permitir, conforme sua natureza:
+- Alterar dimensões.
+- Alterar proporções.
+- Alterar posição.
+- Alterar rotação.
+- Alterar orientação.
+- Alterar geometria.
+- Alterar materiais.
+- Alterar cores.
+- Alterar texturas.
+- Alterar acabamentos.
+- Alterar transparência.
+- Alterar espessura.
+- Alterar detalhes.
+- Alterar componentes internos.
+- Duplicar.
+- Espelhar.
+- Substituir.
+- Deformar.
+- Agrupar.
+- Desagrupar.
+- Ocultar.
+- Bloquear.
+- Excluir.
+
+16.1 Personalização geométrica
+
+Permitir editar a geometria mesmo quando o objeto tiver sido criado pela IA ou importado.
+
+Disponibilizar:
+- Edição de vértices.
+- Edição de arestas.
+- Edição de faces.
+- Extrusão.
+- Recortes.
+- Deformações.
+- Arredondamentos.
+- Chanfros.
+- Escala independente por eixo.
+- Modificação de curvatura.
+- Operações booleanas.
+- Ajustes de topologia.
+
+16.2 Personalização de componentes
+
+Permitir desmontar objetos compostos e editar suas partes.
+
+Exemplo: uma porta deverá permitir editar separadamente:
+- Folha.
+- Moldura.
+- Dobradiças.
+- Puxador.
+- Vidro.
+- Divisórias.
+- Acabamentos.
+
+Uma janela deverá permitir modificar separadamente:
+- Estrutura.
+- Moldura.
+- Vidros.
+- Divisórias.
+- Sistema de abertura.
+- Componentes decorativos.
+
+Um móvel deverá permitir modificar suas partes, proporções e materiais.
+
+16.3 Personalização de materiais
+
+Permitir aplicar materiais diferentes em diferentes superfícies do mesmo objeto.
+
+Não obrigar a alteração do objeto inteiro quando o usuário quiser modificar somente uma parte.
+
+16.4 Personalização de objetos da IA
+
+Nenhum objeto gerado pela inteligência artificial deverá ficar permanentemente bloqueado.
+
+Permitir transformar, modificar, substituir e reconstruir individualmente os elementos.
+
+A IA deverá funcionar como assistente de criação, nunca como proprietária do projeto.
+
+17. ASSISTENTE DE INTELIGÊNCIA ARTIFICIAL PARA CONSTRUÇÃO
+
+Implementar um assistente contextual integrado ao editor.
+
+O usuário poderá descrever o que deseja criar em linguagem natural.
+
+Exemplos:
+- Crie uma mansão de três pavimentos.
+- Construa uma biblioteca com pé-direito duplo.
+- Crie um laboratório subterrâneo.
+- Adicione uma escada helicoidal.
+- Faça uma fachada gótica.
+- Crie um jardim ao redor da residência.
+- Transforme esta sala em um escritório.
+- Reorganize os móveis.
+- Crie uma parede curva.
+- Faça um telhado de quatro águas.
+
+A IA deverá interpretar o comando e executar operações reais sobre o modelo 3D.
+
+17.1 Edição contextual
+
+Quando um objeto estiver selecionado, a IA deverá compreender que os comandos se referem a ele, salvo indicação contrária.
+
+17.2 Preservação do projeto
+
+A IA não deverá reconstruir o projeto inteiro quando o usuário solicitar uma pequena alteração. Deverá modificar somente os componentes necessários.
+
+17.3 Confirmação
+
+Alterações complexas ou potencialmente destrutivas deverão possuir pré-visualização e opção de confirmação.
+
+17.4 Geração de alternativas
+
+Permitir solicitar várias versões de uma construção, fachada, ambiente ou objeto. O usuário poderá comparar as alternativas e escolher qual deseja manter.
+
+18. PRECISÃO, MEDIDAS E FERRAMENTAS TÉCNICAS
+
+Implementar:
+- Sistema métrico.
+- Sistema imperial.
+- Medidas em metros.
+- Centímetros.
+- Milímetros.
+- Pés.
+- Polegadas.
+- Coordenadas XYZ.
+- Ângulos.
+- Distâncias.
+- Áreas.
+- Volumes.
+- Dimensões de componentes.
+- Linhas de referência.
+- Guias.
+- Grades.
+- Alinhamento.
+- Ajuste magnético.
+- Snap configurável.
+
+Permitir digitar medidas exatas diretamente durante a construção.
+
+Exemplo: o usuário seleciona uma parede, digita 4,75 metros e confirma. A parede deverá assumir exatamente essa dimensão.
+
+Permitir configurar precisão decimal e unidades de exibição.
+
+19. ORGANIZAÇÃO, CAMADAS E HIERARQUIA DO PROJETO
+
+Implementar um explorador de projeto semelhante a softwares profissionais de modelagem.
+
+Permitir criar:
+- Pastas.
+- Grupos.
+- Camadas.
+- Coleções.
+- Categorias.
+- Setores.
+- Pavimentos.
+- Ambientes.
+- Componentes.
+- Subcomponentes.
+
+Cada elemento deverá possuir identificação própria.
+
+Permitir:
+- Renomear.
+- Reordenar.
+- Duplicar.
+- Bloquear.
+- Ocultar.
+- Isolar.
+- Excluir.
+- Agrupar.
+- Desagrupar.
+
+Criar uma árvore hierárquica navegável.
+
+20. CÂMERAS E MODOS DE VISUALIZAÇÃO
+
+Implementar:
+- Câmera livre.
+- Câmera orbital.
+- Primeira pessoa.
+- Terceira pessoa.
+- Vista superior.
+- Vista frontal.
+- Vista lateral.
+- Vista posterior.
+- Perspectiva isométrica.
+- Projeção ortográfica.
+- Cortes.
+- Seções.
+- Elevações.
+- Visualização de planta baixa.
+- Visualização explodida.
+
+Permitir salvar posições de câmera favoritas.
+
+21. SISTEMA DE SALVAMENTO E GERENCIAMENTO DE PROJETOS
+
+Cada projeto deverá ser persistido.
+
+Implementar:
+- Salvamento automático.
+- Salvamento manual.
+- Histórico de versões.
+- Recuperação de versões.
+- Duplicação de projetos.
+- Renomeação.
+- Organização em pastas.
+- Miniaturas.
+- Metadados.
+- Data de modificação.
+- Recuperação após falhas.
+
+Não depender exclusivamente da memória temporária do navegador.
+
+Utilizar armazenamento persistente e estrutura de dados adequada.
+
+22. IMPORTAÇÃO E EXPORTAÇÃO
+
+Permitir importar modelos 3D em formatos compatíveis, priorizando:
+- GLB.
+- GLTF.
+- OBJ.
+- STL.
+- FBX, quando suportado.
+- Texturas e imagens.
+- Arquivos de referência.
+
+Permitir exportar:
+- Modelos 3D.
+- Imagens renderizadas.
+- Plantas baixas.
+- Fachadas.
+- Cortes.
+- Elevações.
+- Relatórios dimensionais.
+- Documentação do projeto.
+
+Priorizar formatos GLB/GLTF para intercâmbio de modelos tridimensionais.
+
+23. DOCUMENTAÇÃO ARQUITETÔNICA
+
+Criar ferramentas para gerar automaticamente:
+- Plantas baixas.
+- Plantas de pavimentos.
+- Plantas de cobertura.
+- Cortes arquitetônicos.
+- Fachadas.
+- Elevações.
+- Vistas.
+- Dimensões.
+- Identificação dos ambientes.
+- Áreas.
+- Tabelas de componentes.
+- Relatórios de materiais.
+
+Permitir exportação em PDF e formatos de imagem.
+
+Quando possível, oferecer exportação técnica em formatos CAD.
+
+Identificar claramente documentos conceituais e desenhos técnicos que ainda necessitem de validação profissional.
+
+24. DESEMPENHO E ESCALABILIDADE
+
+O aplicativo deverá ser otimizado para trabalhar com projetos grandes e complexos.
+
+Implementar:
+- Carregamento progressivo.
+- Gerenciamento de memória.
+- Otimização de geometria.
+- Instanciamento de objetos repetidos.
+- Níveis de detalhe (LOD).
+- Renderização eficiente.
+- Carregamento sob demanda.
+- Organização de cenas.
+- Redução de geometria quando apropriado.
+
+Permitir trabalhar com projetos contendo milhares de objetos sem comprometer desnecessariamente a experiência.
+
+25. ARQUITETURA TÉCNICA E TECNOLOGIAS
+
+Escolher uma arquitetura moderna e apropriada para uma aplicação web 3D.
+
+Frontend:
+- React.
+- TypeScript.
+- Interface responsiva.
+- Componentes reutilizáveis.
+
+Motor 3D:
+- Three.js.
+- React Three Fiber, quando apropriado.
+- WebGL.
+- WebGPU quando disponível.
+
+Geometria:
+- Bibliotecas de geometria computacional.
+- Operações booleanas.
+- Ferramentas de edição de malhas.
+- Sistemas paramétricos.
+
+Inteligência artificial:
+- Gemini API para interpretação multimodal, análise de fotografias e comandos.
+- Serviços especializados de reconstrução 3D e fotogrametria quando necessários.
+- Processamento de imagens.
+- Modelos de estimativa de profundidade.
+
+Persistência:
+- Banco de dados.
+- Armazenamento de arquivos.
+- Salvamento automático.
+- Histórico de versões.
+
+Não simular funcionalidades que dependem de serviços externos sem implementar sua integração.
+
+Não colocar chaves de API diretamente no frontend.
+
+Criar uma camada de serviços para integrações externas.
+
+26. DESIGN VISUAL E EXPERIÊNCIA
+
+A interface deverá ter aparência de um software profissional de arquitetura e modelagem 3D.
+
+Direção visual:
+- Moderna.
+- Sofisticada.
+- Técnica.
+- Minimalista.
+- Elegante.
+- Organizada.
+- Visualmente consistente.
+
+Utilizar:
+- Painéis bem estruturados.
+- Ícones intuitivos.
+- Tipografia legível.
+- Hierarquia visual clara.
+- Controles precisos.
+- Menus contextuais.
+- Atalhos de teclado.
+- Tooltips.
+- Indicadores de seleção.
+- Estados visuais claros.
+
+O viewport 3D deverá ocupar a maior parte da tela.
+
+Não utilizar aparência de jogo infantil ou interface excessivamente gamificada.
+
+27. USABILIDADE E ACESSIBILIDADE
+
+Implementar:
+- Atalhos configuráveis.
+- Tooltips.
+- Busca global.
+- Painéis recolhíveis.
+- Controles de câmera intuitivos.
+- Ajuda contextual.
+- Tutoriais opcionais.
+- Interface adaptável.
+- Suporte a diferentes resoluções.
+- Controles acessíveis.
+
+A versão desktop deverá ser a experiência principal, com adaptação para tablets e dispositivos móveis quando possível.
+
+28. INTEGRIDADE GEOMÉTRICA E VALIDAÇÃO
+
+Implementar verificações para identificar:
+- Objetos sobrepostos.
+- Paredes desconectadas.
+- Faces invertidas.
+- Geometrias inválidas.
+- Objetos duplicados.
+- Interseções problemáticas.
+- Aberturas incompatíveis.
+- Elementos sem material.
+- Problemas de alinhamento.
+
+As verificações deverão ser informativas e não modificar automaticamente o projeto sem autorização.
+
+Quando houver funções relacionadas a engenharia estrutural, segurança ou conformidade normativa, não apresentar estimativas automatizadas como certificação técnica.
+
+29. FLUXO DE CONSTRUÇÃO
+
+O fluxo principal deverá ser:
+
+1. Criar um projeto.
+2. Definir dimensões e unidades.
+3. Criar ou importar o terreno.
+4. Construir a estrutura.
+5. Criar pavimentos.
+6. Adicionar paredes.
+7. Inserir portas e janelas.
+8. Criar pisos e tetos.
+9. Adicionar telhados.
+10. Organizar cômodos.
+11. Inserir mobiliário.
+12. Aplicar materiais.
+13. Configurar iluminação.
+14. Desenvolver paisagismo.
+15. Ajustar detalhes.
+16. Visualizar em 3D.
+17. Gerar renderizações.
+18. Exportar o projeto.
+
+O usuário deverá poder começar em qualquer etapa, sem ser obrigado a seguir uma sequência rígida.
+
+30. REQUISITOS OBRIGATÓRIOS DE IMPLEMENTAÇÃO
+
+Não entregue somente:
+- Uma landing page.
+- Um protótipo estático.
+- Uma interface ilustrativa.
+- Um painel com botões sem função.
+- Uma demonstração visual.
+- Um viewport 3D sem ferramentas reais.
+
+O objetivo é construir uma aplicação funcional.
+
+Todos os controles apresentados deverão executar suas respectivas funções.
+
+Implementar de verdade:
+- Seleção.
+- Manipulação.
+- Construção.
+- Modelagem.
+- Edição.
+- Salvamento.
+- Carregamento.
+- Histórico.
+- Importação.
+- Exportação.
+- Renderização.
+
+Se uma funcionalidade avançada depender de uma integração externa, desenvolver sua arquitetura de integração e apresentar claramente os requisitos necessários.
+
+Não apresentar uma função como concluída quando ela for apenas uma simulação.
+
+31. ESTRATÉGIA DE DESENVOLVIMENTO
+
+Desenvolver o aplicativo por etapas técnicas, preservando a arquitetura necessária para a expansão futura.
+
+FASE 1 — NÚCLEO FUNCIONAL
+
+Implementar:
+- Interface principal.
+- Viewport 3D.
+- Navegação de câmera.
+- Seleção de objetos.
+- Formas geométricas.
+- Paredes.
+- Pisos.
+- Portas.
+- Janelas.
+- Propriedades.
+- Dimensões.
+- Salvamento.
+- Histórico.
+
+FASE 2 — CONSTRUÇÃO AVANÇADA
+
+Implementar:
+- Pavimentos.
+- Telhados.
+- Escadas.
+- Rampas.
+- Cômodos.
+- Camadas.
+- Agrupamentos.
+- Geometria avançada.
+- Materiais.
+- Texturas.
+
+FASE 3 — AMBIENTES E VISUALIZAÇÃO
+
+Implementar:
+- Biblioteca de mobiliário.
+- Design de interiores.
+- Paisagismo.
+- Iluminação.
+- Renderização.
+- Câmeras.
+- Documentação arquitetônica.
+
+FASE 4 — INTELIGÊNCIA ARTIFICIAL
+
+Implementar:
+- Assistente de construção.
+- Comandos em linguagem natural.
+- Análise de fotografias.
+- Reconstrução 3D.
+- Reconstrução multivista.
+- Edição assistida.
+- Comparação com referências.
+
+FASE 5 — EXPANSÃO E REFINAMENTO
+
+Implementar:
+- Importação e exportação avançadas.
+- Biblioteca ampliável.
+- Otimização de desempenho.
+- Histórico avançado.
+- Recursos profissionais adicionais.
+- Testes de estabilidade.
+- Melhorias de experiência.
+
+As fases são etapas de desenvolvimento, não justificativas para abandonar funcionalidades.
+
+32. TESTES E CRITÉRIOS DE ACEITAÇÃO
+
+Testar o aplicativo com projetos reais de diferentes complexidades.
+
+Verificar:
+- Criação de ambientes.
+- Construção de paredes irregulares.
+- Edição de geometrias.
+- Alteração de dimensões.
+- Criação de múltiplos pavimentos.
+- Inserção de portas e janelas.
+- Aplicação de materiais.
+- Posicionamento de móveis.
+- Salvamento e recuperação.
+- Importação e exportação.
+- Reconstrução de fotografias.
+- Edição de modelos gerados por IA.
+- Desempenho em projetos grandes.
+
+Corrigir erros de geometria, interface, persistência e interação antes de considerar uma funcionalidade concluída.
+
+33. RESULTADO FINAL ESPERADO
+
+Entregar um aplicativo que funcione como um verdadeiro estúdio digital de arquitetura, construção e criação tridimensional.
+
+O usuário deverá conseguir:
+- Construir qualquer tipo de edificação.
+- Criar ambientes extremamente detalhados.
+- Modelar estruturas complexas.
+- Reproduzir construções a partir de fotografias.
+- Criar ambientes a partir de referências visuais.
+- Modificar todos os componentes editáveis.
+- Criar objetos personalizados.
+- Projetar interiores.
+- Desenvolver paisagismo.
+- Aplicar materiais e iluminação.
+- Visualizar construções em 3D.
+- Gerar imagens realistas.
+- Trabalhar com dimensões precisas.
+- Salvar e exportar seus projetos.
+
+A inteligência artificial deverá atuar como uma ferramenta de assistência e aceleração da criação, enquanto o usuário mantém controle integral sobre cada decisão e cada componente.
+
+PRIORIDADE MÁXIMA: LIBERDADE CRIATIVA, PROFUNDIDADE DE FERRAMENTAS, PRECISÃO, EDITABILIDADE E FUNCIONALIDADE REAL.
+
+Não sacrificar a capacidade de construção em favor de uma interface visualmente bonita.
+
+Não sacrificar a personalização em favor de modelos predefinidos.
+
+Não sacrificar a geometria real em favor de imagens que apenas aparentam ser tridimensionais.
+
+O resultado deverá ser uma plataforma de construção e criação 3D extremamente completa, expansível e tecnicamente sólida.
